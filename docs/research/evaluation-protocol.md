@@ -1,0 +1,7 @@
+# Evaluation protocol
+
+Hold out complete datasets for cross-dataset transfer. For leave-one-generator-out, exclude one family and its derivatives from training, validation and calibration, rotate over development families and use disjoint matched real controls. Keep final datasets and reserved families sealed until all choices are frozen. Never tune from final results.
+
+Report facial manipulation, general tampering and fully generated images separately and pooled. Define fake as positive. Publish support and confusion counts at a validation-fixed threshold. Balanced accuracy averages sensitivity and specificity. Precision measures true positives among flagged samples, recall among actual positives and F1 their harmonic mean. Report ROC-AUC from continuous scores and minimum balanced accuracy across predefined domains. Mark undefined metrics unavailable. Bootstrap intervals by source group.
+
+Compare clean, resized, blurred, screenshot and recompressed inputs at fixed severities. Report reliability plots, Brier score and expected calibration error with fixed bins before and after calibration. Report abstention coverage, selective error and missed positives including deferred cases separately. Audit false negatives by generator, quality and domain and examine false accusations. Document failure categories without publishing media. Any redesign requires fresh independent evaluation.
